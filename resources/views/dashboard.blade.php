@@ -1,8 +1,25 @@
 @extends('layouts.app')
 
+@section('header-extra')
+    @if ($profile)
+        @php($sign = $profile->zodiac())
+        <a href="{{ route('profile.edit') }}" class="text-sm text-stone-600 hover:text-stone-900">
+            {{ $sign['symbol'] }} {{ $sign['name'] }} · {{ \App\Support\Ru::age($profile->age()) }} · <span class="underline">профиль</span>
+        </a>
+    @endif
+@endsection
+
 @section('content')
+    @unless ($profile)
+        <section class="mb-6 rounded-lg border-2 border-dashed border-stone-400 bg-white p-6">
+            <h1 class="font-serif text-xl font-bold">Добро пожаловать!</h1>
+            <p class="mt-2 text-stone-600">Укажите дату рождения и интересы — появятся возраст, знак зодиака, гороскоп и персональная подборка новостей.</p>
+            <a href="{{ route('profile.edit') }}" class="mt-4 inline-block rounded-md bg-stone-900 px-4 py-2 font-medium text-white hover:bg-stone-700">Заполнить профиль</a>
+        </section>
+    @endunless
+
     <section class="rounded-lg bg-white p-6 shadow-sm">
-        <h1 class="font-serif text-xl font-bold">Кабинет</h1>
+        <h2 class="font-serif text-xl font-bold">Кабинет</h2>
         <p class="mt-2 text-stone-600">Здесь появятся плитки: привычки, календарь, развлечения и новости.</p>
     </section>
 @endsection
