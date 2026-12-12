@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" version="2.0">
+	<channel>
+		<title>3DNews: </title>
+		<link>https://3dnews.ru/</link>
+		<description>3DNews: </description>
+		<language>ru</language>
+		<pubDate>Sat, 12 Dec 2026 16:18:39 +0300</pubDate>
+		<lastBuildDate>Sat, 12 Dec 2026 16:18:39 +0300</lastBuildDate>
+		<docs>https://3dnews.ru//rss</docs>
+		<generator>3DNews</generator>
+		<managingEditor>nivnikov@3dnews.ru (Денис Нивников)</managingEditor>
+		<webMaster>admin@3dnews.ru</webMaster>
+		<image>
+		<url>https://3dnews.ru/assets/images/logo.png</url>
+		</image>
+		<atom:link href="https://3dnews.ru//rss" rel="self" type="application/rss+xml"/>
+		<item>
+			<title>«Наше время на исходе» — президент Microsoft предупредил о риске катастрофы из-за ИИ в ближайшие 60 дней</title>
+			<link>https://3dnews.ru/1152549</link>
+			<guid>https://3dnews.ru/1152549/#6b1d0b30ed97360b330301be</guid>
+			<enclosure url="https://3dnews.ru/assets/external/illustrations/2026/12/12/1152549/ai_1.jpg" length="406003" type="image/jpeg"/>
+			<description><![CDATA[
+								Искусственный интеллект развивается быстрее, чем средства контроля над ним, предупредил президент Microsoft Брэд Смит (Brad Smith). &laquo;Наше время на исходе, или, если хотите, мы медленно движемся навстречу аварии, а то и катастрофе&raquo;, &mdash; заявил он в интервью Fortune. Источник изображений: Igor Omilaev / unsplash.com			]]></description>
+			<pubDate>Sat, 12 Dec 2026 13:16:00 +0300</pubDate>
+			<category> - вирусы, трояны, уязвимости в ПО, вопросы безопасности</category>
+		</item>
+		<item>
+			<title>Более 150 криптографов потребовали от OpenAI и Anthropic разрешить им ломать шифрование с помощью ИИ</title>
+			<link>https://3dnews.ru/1152547</link>
+			<guid>https://3dnews.ru/1152547/#6b1cf5d52e91c6d0c406884a</guid>
+			<enclosure url="https://3dnews.ru/assets/external/illustrations/2026/12/12/1152547/claude.jpg" length="158251" type="image/jpeg"/>
+			<description><![CDATA[
+								Более 150 специалистов в области криптографии призвали OpenAI и Anthropic пересмотреть ограничения на использование передовых ИИ-моделей для поиска способов взлома современных криптографических алгоритмов. По мнению исследователей, введённые ради безопасности меры могут привести к обратному результату &mdash; дать злоумышленникам преимущество перед теми, кто занимается защитой информации. Источник изображения: Brecht Corbeel / unsplash.com			]]></description>
+			<pubDate>Sat, 12 Dec 2026 10:44:00 +0300</pubDate>
+			<category> - вирусы, трояны, уязвимости в ПО, вопросы безопасности</category>
+		</item>
+		<item>
+			<title>Успех Anthropic не даёт покоя OpenAI — создатель ChatGPT торопится на IPO уже в первой половине 2027 года</title>
+			<link>https://3dnews.ru/1152545</link>
+			<guid>https://3dnews.ru/1152545/#6b1ce99ec259b4ecd3068233</guid>
+			<enclosure url="https://3dnews.ru/assets/external/illustrations/2026/12/12/1152545/openai.jpg" length="44507" type="image/jpeg"/>
+			<description><![CDATA[
+								Успешный выход Anthropic на биржу в ноябре, похоже, придал уверенности её главному конкуренту &mdash; OpenAI. Разработчик ChatGPT рассчитывает провести первичное публичное размещение акций (IPO) уже в первой половине 2027 года, сообщает Business Insider со ссылкой на источник, недавно обсуждавший сроки размещения с руководством компании. Источник изображения: Dima Solomin / unsplash.com			]]></description>
+			<pubDate>Sat, 12 Dec 2026 10:06:00 +0300</pubDate>
+			<category> - Искусственный интеллект, машинное обучение, нейросети</category>
+		</item>
+		<item>
+			<title>OpenAI представила GPT-6.3 Astra — флагманская ИИ-модель научилась сама слышать и видеть</title>
+			<link>https://3dnews.ru/1152534</link>
+			<guid>https://3dnews.ru/1152534/#6b1c568eabb1b072390140d8</guid>
+			<enclosure url="https://3dnews.ru/assets/external/illustrations/2026/12/11/1152534/gpt63_astra_800x600_nofields_1.jpg" length="298791" type="image/jpeg"/>
+			<description><![CDATA[
+								OpenAI выпустила новую флагманскую модель искусственного интеллекта GPT-6.3 Astra, способную напрямую анализировать аудио- и видеозаписи. Компания также втрое увеличила лимиты использования флагманской модели для ряда платных подписчиков ChatGPT и повысила скорость ее работы через API. Источник изображения: OpenAI			]]></description>
+			<pubDate>Sat, 12 Dec 2026 00:06:00 +0300</pubDate>
+			<category> - Искусственный интеллект, машинное обучение, нейросети</category>
+		</item>
+		<item>
+			<title>Вышел Unreal Engine 5.9: движок напичкали ИИ и добавили запуск игр в браузере</title>
+			<link>https://3dnews.ru/1152532</link>
+			<guid>https://3dnews.ru/1152532/#6b1c4f772b792049a10a382f</guid>
+			<enclosure url="https://3dnews.ru/assets/external/illustrations/2026/12/11/1152532/36475.jpg" length="153855" type="image/jpeg"/>
+			<description><![CDATA[
+								Epic Games выпустила Unreal Engine 5.9, добавив в игровой движок новые инструменты на основе генеративного ИИ, автоматизацию работы с анимацией и экспериментальную поддержку запуска игр непосредственно в браузере. Обновление также расширяет возможности работы с 3D-сценами и включает ряд оптимизаций производительности. Источник изображений: Epic Games			]]></description>
+			<pubDate>Sat, 12 Dec 2026 00:02:00 +0300</pubDate>
+			<category> - игры</category>
+		</item>
+		<item>
+			<title>Три минуты вместо суток: учёные придумали, как быстро проверять настоящую ёмкость б/у аккумуляторов</title>
+			<link>https://3dnews.ru/1152529</link>
+			<guid>https://3dnews.ru/1152529/#6b1c3d3730d5eb573b04db72</guid>
+			<enclosure url="https://3dnews.ru/assets/external/illustrations/2026/12/11/1152529/test_akk.png" length="619414" type="image/x-png"/>
+			<description><![CDATA[
+								Исследователи из Технологического университета Чалмерса (Chalmers University of Technology, Швеция) разработали метод экспресс-диагностики бывших в употреблении литиевых аккумуляторов, позволяющий оценить их остаточную ёмкость примерно за три минуты. Сегодня на такие операции может уходить больше суток на элемент, что усложняет повторное использование сохраняющих работоспособность батарей. Источник изображения: ИИ-генерация ChatGPT/3DNews			]]></description>
+			<pubDate>Fri, 11 Dec 2026 23:51:00 +0300</pubDate>
+			<category> - на острие науки</category>
+		</item>
+		<item>
+			<title>Windows 11 26H2 автоматически установится на ПК под 24H2 и 25H2</title>
+			<link>https://3dnews.ru/1152518</link>
+			<guid>https://3dnews.ru/1152518/#6b1bf39bc4fbca51930be9d6</guid>
+			<enclosure url="https://3dnews.ru/assets/external/illustrations/2026/12/11/1152518/windows.jpg" length="145789" type="image/jpeg"/>
+			<description><![CDATA[
+								Развёртывание обновления Windows 11 26H2 подошло к очередному этапу — теперь оно начнёт автоматически устанавливаться на машины под управлением версий 24H2 и 25H2. Обновление 26H2 до настоящего момента было общедоступным, но устанавливалось только в том случае, когда пользователь проверял его наличие вручную. Источник изображения: windows.com			]]></description>
+			<pubDate>Fri, 11 Dec 2026 17:43:28 +0300</pubDate>
+			<category> - Операционные системы</category>
+		</item>
+		<item>
+			<title>Ethernet разогнался до 1,6 Тбит/с: утверждён стандарт IEEE P802.3dj, но в домашних роутерах он не появится</title>
+			<link>https://3dnews.ru/1152508</link>
+			<guid>https://3dnews.ru/1152508/#6b1bc199f9837876010e47ce</guid>
+			<enclosure url="https://3dnews.ru/assets/external/illustrations/2026/12/11/1152508/ethernet.jpg" length="164988" type="image/jpeg"/>
+			<description><![CDATA[
+								Ассоциация по стандартизации при IEEE утвердила стандарт IEEE P802.3dj, также известный как 1,6-терабитный Ethernet (1.6TbE). Заявленная пропускная способность в 1,6 Тбит/с &mdash; новый рубеж для Ethernet и вдвое превосходит предыдущую версию стандарта. Источник изображения: Jordan Harrison / unsplash.com			]]></description>
+			<pubDate>Fri, 11 Dec 2026 13:11:00 +0300</pubDate>
+			<category> - сети и коммуникации</category>
+		</item>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	</channel>
+</rss>

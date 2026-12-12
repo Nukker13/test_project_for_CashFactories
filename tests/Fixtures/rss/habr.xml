@@ -1,0 +1,712 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+
+  <channel>
+    <title><![CDATA[Все публикации подряд на Хабре]]></title>
+    <link>https://habr.com/ru/articles/</link>
+    <description><![CDATA[Все публикации подряд на Хабре]]></description>
+    <language>ru</language>
+    <managingEditor>editor@habr.com</managingEditor>
+    <generator>habr.com</generator>
+    <pubDate>Sat, 12 Dec 2026 13:22:34 GMT</pubDate>
+    
+    
+      <image>
+        <link>https://habr.com/ru/</link>
+        <url>https://habrastorage.org/webt/ym/el/wk/ymelwk3zy1gawz4nkejl_-ammtc.png</url>
+        <title>Хабр</title>
+      </image>
+    
+
+    
+      
+        
+    
+    <item>
+      <title><![CDATA[«Авито» из‑за технического сбоя вернула деньги за товары по тысячам заказов]]></title>
+      <guid isPermaLink="true">https://habr.com/ru/articles/1119242/</guid>
+      <link>https://habr.com/ru/articles/1119242/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119242</link>
+      <description><![CDATA[<img src="https://habrastorage.org/extt/00/b8/81/00b88197d23c25f9385afd65fef1f267.webp" /><p>Из‑за технической ошибки «Авито» вернула покупателям деньги за&nbsp;уже полученные товары по&nbsp;нескольким тысячам заказов, <a href="https://www.rbc.ru/rbcfreenews/6b1c0d8c4cae581117ebfa49" rel="noopener nofollow">сообщили</a> РБК в&nbsp;пресс‑службе компании. Там отметили, что&nbsp;не&nbsp;будут запускать процедуру возврата, а&nbsp;деньги останутся у&nbsp;пользователей, это станет «тайным Сантой от „Авито“».</p> <a href="https://habr.com/ru/articles/1119242/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119242#habracut">Читать далее</a>]]></description>
+      
+      <pubDate>Sat, 12 Dec 2026 13:06:12 GMT</pubDate>
+      <dc:creator><![CDATA[LizzieSimpson]]></dc:creator>
+      
+      <category><![CDATA[авито]]></category><category><![CDATA[технический сбой]]></category><category><![CDATA[заказы]]></category><category><![CDATA[заказы онлайн]]></category><category><![CDATA[инфослужба]]></category>
+    </item>
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    <item>
+      <title><![CDATA[Flight EST11 BK — доступный стратокастер из недалёкого прошлого]]></title>
+      <guid isPermaLink="true">https://habr.com/ru/companies/ruvds/articles/1092742/</guid>
+      <link>https://habr.com/ru/companies/ruvds/articles/1092742/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1092742</link>
+      <description><![CDATA[<img src="https://habrastorage.org/extt/17/ce/38/17ce38184fe303047191e0a96a05fa77.jpg" /><p>Привет, Хабр! Кто-то с удовольствием изучает эволюцию цифровых гаджетов и компьютерных комплектующих, а меня вдохновляют исследования динамики качества недорогих электрогитар за проходящие годы и десятилетия.</p><p>Сегодняшний экспонат родом из 2010-х предоставляет прекрасную возможность увидеть и услышать, что изменилось с тех времён в сторону дальнейшего удешевления, и удалось ли производителям при этом сохранить или даже улучшить характеристики инструментов.</p> <a href="https://habr.com/ru/articles/1092742/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1092742#habracut">Читать далее</a>]]></description>
+      
+      <pubDate>Sat, 12 Dec 2026 13:01:53 GMT</pubDate>
+      <dc:creator><![CDATA[Lunathecat (RUVDS.com)]]></dc:creator>
+      
+      <category><![CDATA[стратокастер]]></category><category><![CDATA[электрогитара]]></category><category><![CDATA[китайские товары]]></category><category><![CDATA[допиливание]]></category><category><![CDATA[доработка]]></category><category><![CDATA[гитаризм]]></category><category><![CDATA[звукосниматели]]></category><category><![CDATA[звукосниматель]]></category><category><![CDATA[гитара]]></category><category><![CDATA[ruvds_статьи_выходного_дня]]></category>
+    </item>
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    <item>
+      <title><![CDATA[Представлена мобильная платформа /e/OS 4.5]]></title>
+      <guid isPermaLink="true">https://habr.com/ru/articles/1118328/</guid>
+      <link>https://habr.com/ru/articles/1118328/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118328</link>
+      <description><![CDATA[<img src="https://habrastorage.org/extt/7c/90/2c/7c902cde5b9d2974b831c8b39af05d25.png" /><p>В начале декабря 2026 года <a href="https://e.foundation/leaving-apple-google-e-os-4-5-1-is-out-holiday-sale-at-murena-from-december-8-to-23/" rel="noopener nofollow">состоялся</a> релиз мобильной платформы <a href="https://e.foundation/e-os/" rel="noopener nofollow">/e/OS 4.5</a>, сфокусированной на&nbsp;конфиденциальности пользовательских данных (deGoogled). Проект основан разработчиком Гаэлем Дювалем (<a href="https://en.wikipedia.org/wiki/Ga%C3%ABl_Duval" rel="noopener nofollow">Gaël Duval</a>), создателем дистрибутива Mandrake Linux. Решение <a href="https://doc.e.foundation/devices" rel="noopener nofollow">поддерживает</a> 287&nbsp;моделей смартфонов и <a href="https://e.foundation/get-e-os/" rel="noopener nofollow">представляет</a> сборки прошивок для&nbsp;наиболее популярных из&nbsp;них. </p> <a href="https://habr.com/ru/articles/1118328/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118328#habracut">Читать далее</a>]]></description>
+      
+      <pubDate>Sat, 12 Dec 2026 12:55:27 GMT</pubDate>
+      <dc:creator><![CDATA[denis-19]]></dc:creator>
+      
+      <category><![CDATA[e OS 4.5]]></category>
+    </item>
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    <item>
+      <title><![CDATA[Как ИИ-боты провоцируют естественное поведение людей]]></title>
+      <guid isPermaLink="true">https://habr.com/ru/articles/1119240/</guid>
+      <link>https://habr.com/ru/articles/1119240/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119240</link>
+      <description><![CDATA[<img src="https://habrastorage.org/extt/d3/4f/0e/d34f0ed7e37d7d7948bfe63ae1423953.jpg" /><p><em>Мы их не видим, мы их не слышим, мы с ними говорим, и они нам отвечают. Их гораздо больше, чем мы можем представить. Они выводят нас на эмоции, вынуждают общаться и действовать, вводят в заблуждения и вкладываются в эффект бабочки — и все это кажется нам естественным, мы их не замечаем.</em></p><p>Ниже кратко делюсь своим опытом по исследованию искусственного поведения пользователей в интернете. </p> <a href="https://habr.com/ru/articles/1119240/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119240#habracut">Читать далее</a>]]></description>
+      
+      <pubDate>Sat, 12 Dec 2026 12:43:45 GMT</pubDate>
+      <dc:creator><![CDATA[goodzone_z]]></dc:creator>
+      
+      <category><![CDATA[реклама в телеграме]]></category><category><![CDATA[реклама в интернете]]></category><category><![CDATA[боты телеграм]]></category><category><![CDATA[маркетинг]]></category>
+    </item>
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    <item>
+      <title><![CDATA[«Мы уже собрали приложение с ИИ – осталось выложить». Что проверить до прода]]></title>
+      <guid isPermaLink="true">https://habr.com/ru/companies/amiga_ru/articles/1119238/</guid>
+      <link>https://habr.com/ru/companies/amiga_ru/articles/1119238/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119238</link>
+      <description><![CDATA[<img src="https://habrastorage.org/extt/b8/60/a2/b860a2b058b36187cb0de47208493662.png" /><p>Работающее демо легко принять за готовый продукт. Но до прода еще остаются права доступа, секреты, почта, бэкапы и фоновые задачи. <br>В статье разбираем, что можно оставить, что укрепить, а что безопаснее заменить.</p> <a href="https://habr.com/ru/articles/1119238/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119238#habracut">Читать далее</a>]]></description>
+      
+      <pubDate>Sat, 12 Dec 2026 12:42:57 GMT</pubDate>
+      <dc:creator><![CDATA[Amiga_team (Amiga)]]></dc:creator>
+      
+      <category><![CDATA[ИИ-прототип]]></category><category><![CDATA[вайбкодинг]]></category><category><![CDATA[веб-разработка]]></category><category><![CDATA[информационная безопасность]]></category><category><![CDATA[авторизация]]></category><category><![CDATA[API]]></category><category><![CDATA[продакшен]]></category><category><![CDATA[чек-лист]]></category><category><![CDATA[эксплуатация]]></category>
+    </item>
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    <item>
+      <title><![CDATA[Жесткие диски на 60 ТБ и больше: как ИИ помогает преодолеть ограничения магнитной записи]]></title>
+      <guid isPermaLink="true">https://habr.com/ru/companies/ru_mts/articles/1118294/</guid>
+      <link>https://habr.com/ru/companies/ru_mts/articles/1118294/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118294</link>
+      <description><![CDATA[<img src="https://habrastorage.org/extt/3e/63/c2/3e63c272c49794125b53cc05578a90c9.png" /><p>Когда места для новых пластин в корпусе жесткого диска уже не остается, единственный способ нарастить объем — выжать максимум из каждой пластины за счет более плотной записи. Но чем меньше участок под один бит, тем выше цена каждой ошибки: удержать намагниченность стабильной годами становится сложнее и данные рискуют потеряться.&nbsp;</p><p>Команда из японского Национального института материаловедения (NIMS) решила подойти к задаче практично — оптимизировать состав и технологию изготовления магнитного покрытия. Перебрать вручную сотни возможных комбинаций параметров напыления в лаборатории — задача долгая и ресурсозатратная, поэтому часть поиска доверили алгоритмам. Давайте посмотрим, что в итоге получилось.</p> <a href="https://habr.com/ru/articles/1118294/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118294#habracut">Читать далее</a>]]></description>
+      
+      <pubDate>Sat, 12 Dec 2026 12:33:51 GMT</pubDate>
+      <dc:creator><![CDATA[BiktorSergeev (МТС)]]></dc:creator>
+      
+      <category><![CDATA[жесткие диски]]></category><category><![CDATA[hdd]]></category><category><![CDATA[hamr]]></category><category><![CDATA[магнитная запись]]></category><category><![CDATA[плотность записи]]></category><category><![CDATA[FePt]]></category>
+    </item>
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    <item>
+      <title><![CDATA[Секретный падеж в русском языке]]></title>
+      <guid isPermaLink="true">https://habr.com/ru/articles/1119160/</guid>
+      <link>https://habr.com/ru/articles/1119160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119160</link>
+      <description><![CDATA[<img src="https://habrastorage.org/extt/4b/fe/3c/4bfe3c29d9ad94c21fb445d7b3316c36.jpeg" /><p>Об этом правиле русского языка вам никогда не рассказывали в школе. Однако вы всё равно его соблюдаете, чутко улавливая оттенки грамматики и смысла.</p><p>Со школьной скамьи мы помним, что падежи – это такая непонятная нудная штука, которая как-то связана с Иваном, самостоятельно родившим ребёнка. На самом деле, падежи – это попытка ученых обяснить и классифицировать сложнейшую систему, которая увязывает слова между собой. И не всегда это сделать легко.</p> <a href="https://habr.com/ru/articles/1119160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119160#habracut">Читать далее</a>]]></description>
+      
+      <pubDate>Sat, 12 Dec 2026 12:00:49 GMT</pubDate>
+      <dc:creator><![CDATA[CatScience]]></dc:creator>
+      
+      <category><![CDATA[лингвистика]]></category><category><![CDATA[грамматика]]></category><category><![CDATA[падеж]]></category>
+    </item>
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    <item>
+      <title><![CDATA[Как в 1988 обычный Ту-155 превратили в летающий термос на водороде]]></title>
+      <guid isPermaLink="true">https://habr.com/ru/companies/selectel/articles/1115202/</guid>
+      <link>https://habr.com/ru/companies/selectel/articles/1115202/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115202</link>
+      <description><![CDATA[<img src="https://habrastorage.org/extt/c0/58/6b/c0586bea04c0b5254ef3b9c3101ea3e9.jpg" /><p>Если вы бывали на авиасалоне в Жуковском, то могли пройти мимо самой обычной с виду «тушки». Таких Ту-154 построили больше тысячи, и конкретно этот самолет легко не заметить. Только весной 1988 у нее в хвосте салона вместо кресел стоял термос размером с комнату, внутри плескался жидкий водород при температуре -253 °C, и на этом водороде она первой из пассажирских поднялась в воздух.</p><p>Airbus свой водородный самолет обещал к 2035 году, потом отложил, сейчас говорят уже про 2040-е. А эта «тушка» слетала на водороде почти 40 лет назад, потом пересела на газ и добралась на нем аж до Ниццы. Водородный двигатель ей собрали в Куйбышеве. В этой работе участвовали люди, которые до этого делали двигатели для лунной ракеты.</p><p>Итак, сейчас на этот самолет мало кто смотрит, а зря. На нем уже разбирались почти со всем, во что Airbus упирается сегодня: где держать топливо, которое так и норовит выкипеть, и как жить рядом с газом, которому для пожара хватает крошечной искры. Наливайте чай, рассказ будет длинный. Это невероятная история Ту-155, который ставил рекорды, но так и не стал серийным.</p> <a href="https://habr.com/ru/articles/1115202/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115202#habracut">ding!</a>]]></description>
+      
+      <pubDate>Sat, 12 Dec 2026 12:00:49 GMT</pubDate>
+      <dc:creator><![CDATA[pilot_artem (Selectel)]]></dc:creator>
+      
+      <category><![CDATA[Ту-155]]></category><category><![CDATA[водородный самолет]]></category><category><![CDATA[жидкий водород]]></category><category><![CDATA[Туполев]]></category><category><![CDATA[история авиации]]></category><category><![CDATA[авиация]]></category><category><![CDATA[Airbus ZEROe]]></category><category><![CDATA[сжиженный газ]]></category><category><![CDATA[СССР]]></category><category><![CDATA[selectel]]></category>
+    </item>
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+
+  
+
+  
+
+	
+  
+
+  
+    
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+
+  
+
+  
+
+	
+  
+
+  
+    
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+    
+    
+  
+
+  
+
+  
+
+	
+  
+
+  
+
+  
+
+      
+
+      
+
+      
+
+    
+  </channel>
+</rss>

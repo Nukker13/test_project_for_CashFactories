@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Duplicates Test Feed</title>
+    <link>http://example.com</link>
+    <description>Feed testing duplicate links</description>
+    <item>
+      <title>Первая новость</title>
+      <link>http://example.com/article/123</link>
+      <description>Описание первой новости</description>
+      <pubDate>Fri, 12 Dec 2026 10:00:00 +0000</pubDate>
+      <guid>http://example.com/article/123</guid>
+    </item>
+    <item>
+      <title>Первая новость (с utm параметром)</title>
+      <link>http://example.com/article/123?utm_source=rss</link>
+      <description>То же описание, но с параметром отслеживания</description>
+      <pubDate>Fri, 12 Dec 2026 10:05:00 +0000</pubDate>
+      <guid>http://example.com/article/123?utm_source=rss</guid>
+    </item>
+    <item>
+      <title>Вторая новость</title>
+      <link>http://example.com/article/456</link>
+      <description>Описание второй новости</description>
+      <pubDate>Fri, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <guid>http://example.com/article/456</guid>
+    </item>
+  </channel>
+</rss>

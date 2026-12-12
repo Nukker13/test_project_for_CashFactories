@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Minimal Feed</title>
+    <link>http://example.com</link>
+    <description>Feed with minimal items</description>
+    <item>
+      <title>Тестовая новость 1</title>
+      <link>http://example.com/minimal-1</link>
+    </item>
+    <item>
+      <title>Тестовая новость 2</title>
+      <link>http://example.com/minimal-2</link>
+    </item>
+  </channel>
+</rss>

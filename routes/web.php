@@ -3,6 +3,7 @@
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\FunController;
 use App\Http\Controllers\HabitController;
+use App\Http\Controllers\NewsController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
@@ -18,3 +19,5 @@ Route::delete('/habits/{habit}', [HabitController::class, 'destroy'])->whereNumb
 Route::post('/tarot', [FunController::class, 'draw'])->name('tarot.draw');
 Route::post('/dice', [FunController::class, 'roll'])->name('dice.roll');
 
+Route::get('/news', [NewsController::class, 'index'])->name('news.index');
+Route::post('/news/refresh', [NewsController::class, 'refresh'])->name('news.refresh');

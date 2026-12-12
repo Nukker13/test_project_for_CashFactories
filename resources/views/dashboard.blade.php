@@ -35,6 +35,7 @@
                 @include('tiles.tarot')
                 @include('tiles.dice')
             </div>
+            @include('tiles.news')
         </div>
     </div>
 @endsection

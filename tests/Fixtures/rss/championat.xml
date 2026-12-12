@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+                                    <title>Чемпионат.com</title>
+                <description>Новости спорта, статистика и онлайн-трансляции на Чемпионат.com</description>
+                        <link>https://www.championat.com</link>
+            <language>ru</language>
+            <image>
+                <url>https://st.championat.com/i/rss-logo.png</url>
+                <title>Чемпионат.com</title>
+                <link>https://www.championat.com</link>
+            </image>
+            <atom:link rel="self" href="http://api.championat.com/export/rss/brief/?type=news"/>
+                            <atom:link rel="next" href="http://api.championat.com/export/rss/brief/?type=news&amp;cursor=6b1d4261cc5a9ed3800091a1"/>
+                                        <item>
+                                                            <guid>https://www.championat.com/football/news-6737478-tmw-habi-alonso-hochet-perehoda-jyldyza-v-chelsi-ego-stoimost-eur-100-mln.html</guid>
+                                            <title>TMW: Хаби Алонсо хочет перехода Йылдыза в «Челси», его стоимость — € 100 млн</title>
+                                            <link>https://www.championat.com/football/news-6737478-tmw-habi-alonso-hochet-perehoda-jyldyza-v-chelsi-ego-stoimost-eur-100-mln.html</link>
+                                                                <pubDate>Sat, 12 Dec 2026 16:20:59 +0300</pubDate>
+                                            <description>Главный тренер «Челси» Хаби Алонсо хочет, чтобы клуб приобрёл крайнего нападающего «Ювентуса» Кенана Йылдыза.</description>
+                                <author>Дмитрий Тучков</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">Англия</category>
+                            <category domain="sections">Италия</category>
+                                    <category domain="tags">Трансферы</category><category domain="tags">ФК Челси</category><category domain="tags">ФК Ювентус</category><category domain="tags">Хаби Алонсо</category><category domain="tags">Кенан Йылдыз</category>        <category domain="content_type">news</category>
+                                                <enclosure url="https://img.championat.com/news/big/x/x/tmw-habi-alonso-hochet-perehoda-jyldyza-v-chelsi-ego-stoimost-eur-100-mln_1797081658250888069.jpg" length="138162" type="image/jpeg" source="Getty Images" width="1350" height="900"/>
+                                                            </item>
+                    <item>
+                                                            <guid>https://www.championat.com/hockey/news-6737464-vladelec-vashingtona-ya-by-hotel-chtoby-ovechkin-ostalsya-svyazan-s-kepitalz-na-vsyu-zhizn.html</guid>
+                                            <title>Владелец «Вашингтона»: я бы хотел, чтобы Овечкин остался связан с «Кэпиталз» на всю жизнь</title>
+                                            <link>https://www.championat.com/hockey/news-6737464-vladelec-vashingtona-ya-by-hotel-chtoby-ovechkin-ostalsya-svyazan-s-kepitalz-na-vsyu-zhizn.html</link>
+                                                                <pubDate>Sat, 12 Dec 2026 16:18:38 +0300</pubDate>
+                                            <description>Владелец «Вашингтон Кэпиталз» Тед Леонсис поделился мыслями о вкладе российского нападающего Александра Овечкина в клуб.</description>
+                                <author>Настя Винник</author>
+                                                        <category>Хоккей</category>
+                                    <category domain="sections">НХЛ</category>
+                                    <category domain="tags">Вашингтон Кэпиталз</category><category domain="tags">Александр Овечкин</category><category domain="tags">Последний сезон Овечкина в НХЛ</category><category domain="tags">Тед Леонсис</category>        <category domain="content_type">news</category>
+                                                <enclosure url="https://img.championat.com/news/big/o/y/vladelec-vashingtona-ya-by-hotel-chtoby-ovechkin-ostalsya-svyazan-s-kepitalz-na-vsyu-zhizn_1797081517131711896.jpg" length="173421" type="image/jpeg" source="Getty Images" width="1350" height="900"/>
+                                                            </item>
+                    <item>
+                                                            <guid>https://www.championat.com/figureskating/news-6737486-aleksandra-trusova-menya-vsegda-interesuet-tolko-pervoe-mesto.html</guid>
+                                            <title>Александра Трусова: меня всегда интересует только первое место</title>
+                                            <link>https://www.championat.com/figureskating/news-6737486-aleksandra-trusova-menya-vsegda-interesuet-tolko-pervoe-mesto.html</link>
+                                                                <pubDate>Sat, 12 Dec 2026 16:17:39 +0300</pubDate>
+                                            <description>Серебряный призёр Олимпиады-2022 в одиночном катании российская фигуристка Александра Игнатова (Трусова) рассказала, с каким настроем подходила к финалу Гран-при ISU — 2026/2027 в Китае.</description>
+                                <author>Соня Касаткина</author>
+                                                        <category>Фигурное катание</category>
+                                    <category domain="sections">Гран-при ISU</category>
+                                    <category domain="tags">Александра Игнатова (Трусова)</category>        <category domain="content_type">news</category>
+                                                <enclosure url="https://img.championat.com/news/big/k/i/aleksandra-trusova-menya-vsegda-interesuet-tolko-pervoe-mesto_17970814531611850061.jpg" length="106830" type="image/jpeg" source="Getty Images" width="1350" height="900"/>
+                                                            </item>
+                    <item>
+                                                            <guid>https://www.championat.com/figureskating/news-6737484-vsyo-horosho-pochti-ne-bolit-trusova-o-svoyom-tekuschem-sostoyanii-zdorovya.html</guid>
+                                            <title>«Всё хорошо, почти не болит». Трусова — о своём текущем состоянии здоровья</title>
+                                            <link>https://www.championat.com/figureskating/news-6737484-vsyo-horosho-pochti-ne-bolit-trusova-o-svoyom-tekuschem-sostoyanii-zdorovya.html</link>
+                                                                <pubDate>Sat, 12 Dec 2026 16:16:55 +0300</pubDate>
+                                            <description>Серебряный призёр Олимпиады-2022 в одиночном катании российская фигуристка Александра Игнатова (Трусова), две недели назад перенёсшая операцию на колене, оценила текущее состояние своего здоровья.</description>
+                                <author>Соня Касаткина</author>
+                                                        <category>Фигурное катание</category>
+                                    <category domain="sections">Гран-при ISU</category>
+                                    <category domain="tags">Александра Игнатова (Трусова)</category>        <category domain="content_type">news</category>
+                                                <enclosure url="https://img.championat.com/news/big/z/j/vsyo-horosho-pochti-ne-bolit-trusova-o-svoyom-tekuschem-sostoyanii-zdorovya_1797081415267295545.jpg" length="84356" type="image/jpeg" source="Голубович Дмитрий, «Чемпионат»" width="1350" height="900"/>
+                                                            </item>
+                    <item>
+                                                            <guid>https://www.championat.com/basketball/news-6737490-arenas-obyasnil-pochemu-o-majkle-dzhordane-mogut-perestat-govorit-posle-uhoda-lebrona.html</guid>
+                                            <title>Аренас объяснил, почему о Майкле Джордане могут перестать говорить после ухода Леброна</title>
+                                            <link>https://www.championat.com/basketball/news-6737490-arenas-obyasnil-pochemu-o-majkle-dzhordane-mogut-perestat-govorit-posle-uhoda-lebrona.html</link>
+                                                                <pubDate>Sat, 12 Dec 2026 16:16:55 +0300</pubDate>
+                                            <description>Трёхкратный участник Матча всех звёзд НБА Гилберт Аренас высказался о будущем дискуссии относительно величайшего баскетболиста в истории после завершения профессиональной карьеры Леброна Джеймса.</description>
+                                <author>Артемий Берстенев</author>
+                                                        <category>Баскетбол</category>
+                                    <category domain="sections">НБА</category>
+                                    <category domain="tags">Леброн Джеймс</category><category domain="tags">Филадельфия Сиксерс</category><category domain="tags">Майкл Джордан</category><category domain="tags">Гилберт Аренас</category>        <category domain="content_type">news</category>
+                                                <enclosure url="https://img.championat.com/news/big/h/y/arenas-obyasnil-pochemu-o-majkle-dzhordane-mogut-perestat-govorit-posle-uhoda-lebrona_17970814141306829617.jpg" length="222840" type="image/jpeg" source="Getty Images" width="1350" height="900"/>
+                                                            </item>
+                    <item>
+                                                            <guid>https://www.championat.com/figureskating/news-6737480-anna-pogorilaya-raskritikovala-sudej-posle-pyatogo-mesta-trusovoj-na-finale-gran-pri.html</guid>
+                                            <title>Анна Погорилая раскритиковала судей после пятого места Трусовой на финале Гран-при</title>
+                                            <link>https://www.championat.com/figureskating/news-6737480-anna-pogorilaya-raskritikovala-sudej-posle-pyatogo-mesta-trusovoj-na-finale-gran-pri.html</link>
+                                                                <pubDate>Sat, 12 Dec 2026 16:15:33 +0300</pubDate>
+                                            <description>Бронзовый призёр чемпионата мира — 2016 фигуристка Анна Погорилая раскритиковала судей после пятого места серебряного призёра Олимпиады-2022 Александры Игнатовой (Трусовой).</description>
+                                <author>Владислав Круглов</author>
+                                                        <category>Фигурное катание</category>
+                                    <category domain="sections">Гран-при ISU</category>
+                                    <category domain="tags">Эксклюзив</category><category domain="tags">Александра Игнатова (Трусова)</category><category domain="tags">Анна Погорилая</category>        <category domain="content_type">news</category>
+                                                <enclosure url="https://img.championat.com/news/big/e/m/anna-pogorilaya-raskritikova.jpg" length="88814" type="image/jpeg" source="Голубович Дмитрий, «Чемпионат»" width="1350" height="900"/>
+                                                            </item>
+                    <item>
+                                                            <guid>https://www.championat.com/football/news-6737470-de-la-fuente-yamal-sposoben-spravlyatsya-s-kolossalnym-davleniem-so-storony-smi.html</guid>
+                                            <title>Де ла Фуэнте: Ямаль способен справляться с колоссальным давлением со стороны СМИ</title>
+                                            <link>https://www.championat.com/football/news-6737470-de-la-fuente-yamal-sposoben-spravlyatsya-s-kolossalnym-davleniem-so-storony-smi.html</link>
+                                                                <pubDate>Sat, 12 Dec 2026 16:15:05 +0300</pubDate>
+                                            <description>Главный тренер сборной Испании Луис де ла Фуэнте высоко оценил психологическую устойчивость нападающего национальной команды Ламина Ямаля, а также отметил его самоотдачу на чемпионате мира 2026 года.</description>
+                                <author>Владислав Гудукин</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">Испания</category>
+                                    <category domain="tags">Сборная Испании — Футбол</category><category domain="tags">Ламин Ямаль</category><category domain="tags">Луис де ла Фуэнте</category>        <category domain="content_type">news</category>
+    <category domain="content_importance">breaking</category>                                            <enclosure url="https://img.championat.com/news/big/o/g/de-la-fuente-yamal-sposoben-spravlyatsya-s-kolossalnym-davleniem-so-storony-smi_1797080861664887107.jpg" length="113189" type="image/jpeg" source="Getty Images" width="1350" height="900"/>
+                                                            </item>
+                    <item>
+                                                            <guid>https://www.championat.com/football/news-6736958-pari-sen-zhermen-parizh-onlajn-translyaciya-matcha-14-go-tura-ligi-1-2026-2027-nachnetsya-v-19-15.html</guid>
+                                            <title>«ПСЖ» — «Париж»: онлайн-трансляция матча 14-го тура Лиги 1 — 2026/2027 начнётся в 19:15</title>
+                                            <link>https://www.championat.com/football/news-6736958-pari-sen-zhermen-parizh-onlajn-translyaciya-matcha-14-go-tura-ligi-1-2026-2027-nachnetsya-v-19-15.html</link>
+                                                                <pubDate>Sat, 12 Dec 2026 16:15:05 +0300</pubDate>
+                                            <description>Сегодня, 12 декабря, состоится матч 14-го тура французской Лиги 1 сезона-2026/2027, в котором встретятся «ПСЖ» и «Париж».</description>
+                                <author>Дмитрий Тучков</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">Франция</category>
+                                    <category domain="tags">ФК ПСЖ</category><category domain="tags">ФК Париж</category>        <category domain="content_type">news</category>
+                                                <enclosure url="https://img.championat.com/news/big/q/u/pszh-parizh-onlajn-translyaciya-matcha-14-go-tura-ligi-1-2026-2027-nachnyotsya-v-19-15_17970549741648639172.jpg" length="135560" type="image/jpeg" source="Shaun Botterill/Getty Images" width="1350" height="900"/>
+                                                            </item>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+            </channel>
+</rss>

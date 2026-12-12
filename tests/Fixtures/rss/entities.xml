@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Entities Test Feed</title>
+    <link>http://example.com</link>
+    <description>Feed testing entities</description>
+    <item>
+      <title>&quot;Яндекс&quot; представил новые возможности</title>
+      <link>http://example.com/1</link>
+      <description>&amp;quot;Компания&amp;quot; объявила о расширении</description>
+      <pubDate>Fri, 12 Dec 2026 10:00:00 +0000</pubDate>
+      <guid>http://example.com/1</guid>
+    </item>
+    <item>
+      <title><![CDATA[<b>Жирный</b> заголовок «в кавычках»]]></title>
+      <link>http://example.com/2</link>
+      <description><![CDATA[<script>alert(1)</script>Это тестовое описание с HTML]]></description>
+      <pubDate>Fri, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <guid>http://example.com/2</guid>
+    </item>
+    <item>
+      <title>Заголовок с тире &#8212; вот так</title>
+      <link>http://example.com/3</link>
+      <description>Описание с символом &#169; и &#8212;</description>
+      <pubDate>Fri, 12 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>http://example.com/3</guid>
+    </item>
+  </channel>
+</rss>

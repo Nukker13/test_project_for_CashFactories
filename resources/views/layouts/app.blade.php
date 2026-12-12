@@ -11,6 +11,8 @@
         body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; line-height: 1.5; color: #1c1917; background: #f5f5f4; }
         img { max-width: 100%; height: auto; }
         [x-cloak] { display: none !important; }
+        /* Во время htmx-запроса подборка приглушается — видно, что идёт обновление (V4). */
+        .news-feed.htmx-request > :not(.news-skeleton) { opacity: .45; transition: opacity .2s; }
     </style>
 
     {{-- Без Node: Tailwind, Alpine и htmx через CDN (версии зафиксированы) --}}

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <atom:link href="https://rss.stopgame.ru/rss_news.xml" rel="self" type="application/rss+xml"/>
+    <generator>RSS Generator 2.1.1</generator>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <title>Игровые новости от StopGame</title>
+    <link>https://stopgame.ru</link>
+    <description>Ежедневные игровые новости</description>
+    <language>ru-RU</language>
+    <pubDate>Sat, 12 Dec 2026 16:00:08 +0300</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:00:08 +0300</lastBuildDate>
+    <image>
+      <url>https://images.stopgame.ru/site/logos/stopgame.logo.square.140.png</url>
+      <title>Игровые новости от StopGame</title>
+      <link>https://stopgame.ru</link>
+      <width>140</width>
+      <height>140</height>
+      <description>StopGame - об играх интересно</description>
+    </image>
+    <ttl>60</ttl>
+    <item>
+      <title>В Crimson Desert доработали анимацию NPC, строительство и не только</title>
+      <description>Корейцы из Pearl Abyss не устают снабжать Crimson Desert обновлениями. Накануне студия выпустила ещё один апдейт.… […]</description>
+      <link>https://stopgame.ru/newsdata/73882/v_crimson_desert_dorabotali_animaciyu_npc_stroitelstvo_i_ne_tolko</link>
+      <comments>https://stopgame.ru/newsdata/73882/v_crimson_desert_dorabotali_animaciyu_npc_stroitelstvo_i_ne_tolko#comments</comments>
+      <enclosure url="https://images.stopgame.ru/news/2026/12/11/9RQWTgs.jpg" length="298131" type="image/jpg"/>
+      <guid isPermaLink="true">https://stopgame.ru/newsdata/73882/v_crimson_desert_dorabotali_animaciyu_npc_stroitelstvo_i_ne_tolko</guid>
+      <pubDate>Fri, 11 Dec 2026 23:45:55 +0300</pubDate>
+    </item>
+    <item>
+      <title>Path of Exile 2 вышла в полноценный релиз и стала бесплатной</title>
+      <description>Свершилось! Спустя два года пребывания в раннем доступе Path of Exile 2 наконец-то добралась до полноценного релиза. Как и было обещано, с выходом версии 1.0 игра стала условно-бесплатной на всех целевых платформах.… […]</description>
+      <link>https://stopgame.ru/newsdata/73881/path_of_exile_2_vyshla_v_polnocennyy_reliz_i_stala_besplatnoy</link>
+      <comments>https://stopgame.ru/newsdata/73881/path_of_exile_2_vyshla_v_polnocennyy_reliz_i_stala_besplatnoy#comments</comments>
+      <enclosure url="https://images.stopgame.ru/news/2026/12/11/-XD3gS9z.jpg" length="598179" type="image/jpg"/>
+      <guid isPermaLink="true">https://stopgame.ru/newsdata/73881/path_of_exile_2_vyshla_v_polnocennyy_reliz_i_stala_besplatnoy</guid>
+      <pubDate>Fri, 11 Dec 2026 23:17:35 +0300</pubDate>
+    </item>
+    <item>
+      <title>В HITMAN появится Джанкарло Эспозито — и другие новости о серии</title>
+      <description>IO Interactive поделилась пачкой анонсов, связанных с франшизой HITMAN. Помимо всего прочего, компания представила ещё одну звёздную неуловимую цель и похвастала успехами World of Assassination. Далее — главное.… […]</description>
+      <link>https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii</link>
+      <comments>https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii#comments</comments>
+      <enclosure url="https://images.stopgame.ru/news/2026/12/11/1r02EgA.jpg" length="587418" type="image/jpg"/>
+      <guid isPermaLink="true">https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii</guid>
+      <pubDate>Fri, 11 Dec 2026 19:32:56 +0300</pubDate>
+    </item>
+    <item>
+      <title>Первые три BioShock получили бесплатное обновление до Legacy Edition</title>
+      <description>Издатель 2K выпустил крупное бесплатное обновление Legacy Edition для сборника BioShock: The Collection. Вместе с ним коллекция сменила название на BioShock: Legacy Collection, а все три игры получили новые издания, дополнительные коллекционные предметы, достижения и техниче… […]</description>
+      <link>https://stopgame.ru/newsdata/73880/pervye_tri_bioshock_poluchili_besplatnoe_obnovlenie_do_legacy_edition</link>
+      <comments>https://stopgame.ru/newsdata/73880/pervye_tri_bioshock_poluchili_besplatnoe_obnovlenie_do_legacy_edition#comments</comments>
+      <enclosure url="https://images.stopgame.ru/news/2026/12/11/-_4n-JnTg.jpg" length="794075" type="image/jpg"/>
+      <guid isPermaLink="true">https://stopgame.ru/newsdata/73880/pervye_tri_bioshock_poluchili_besplatnoe_obnovlenie_do_legacy_edition</guid>
+      <pubDate>Fri, 11 Dec 2026 19:32:29 +0300</pubDate>
+    </item>
+    <item>
+      <title>Hollow Knight: Silksong получила бесплатное дополнение Sea of Sorrow</title>
+      <description>Silksong Today! Независимые австралийские разработчики из Team Cherry объявили о релизе масштабного дополнения Sea of ​​Sorrow для Hollow Knight: Silksong.… […]</description>
+      <link>https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow</link>
+      <comments>https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow#comments</comments>
+      <enclosure url="https://images.stopgame.ru/news/2026/12/11/8Jtmnou3.jpg" length="384967" type="image/jpg"/>
+      <guid isPermaLink="true">https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow</guid>
+      <pubDate>Fri, 11 Dec 2026 18:37:57 +0300</pubDate>
+    </item>
+    <item>
+      <title>Capcom проведёт презентацию по Mega Man на следующей неделе</title>
+      <description>С окончанием церемонии The Game Awards 2026 сотрудники Capcom объявили, что 17 декабря в 01:00 по Москве стартует презентация Rockman Anniversary Special, посвящённая 39-летию франшизы Mega Man.… […]</description>
+      <link>https://stopgame.ru/newsdata/73877/capcom_provedet_prezentaciyu_po_mega_man_na_sleduyuschey_nedele</link>
+      <comments>https://stopgame.ru/newsdata/73877/capcom_provedet_prezentaciyu_po_mega_man_na_sleduyuschey_nedele#comments</comments>
+      <enclosure url="https://images.stopgame.ru/news/2026/12/11/H3F0g3_.jpg" length="306632" type="image/jpg"/>
+      <guid isPermaLink="true">https://stopgame.ru/newsdata/73877/capcom_provedet_prezentaciyu_po_mega_man_na_sleduyuschey_nedele</guid>
+      <pubDate>Fri, 11 Dec 2026 18:17:13 +0300</pubDate>
+    </item>
+    <item>
+      <title>Продажи 007 First Light превысили 5 млн копий</title>
+      <description>Только вчера 007 First Light получила бесплатную добавку, но у IO Interactive есть ещё пара анонсов. Один касается дополнительного контента в рамках пострелизной поддержки, а второй — числа проданных копий.… […]</description>
+      <link>https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy</link>
+      <comments>https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy#comments</comments>
+      <enclosure url="https://images.stopgame.ru/news/2026/12/11/MQ4PDYW1.jpg" length="478430" type="image/jpg"/>
+      <guid isPermaLink="true">https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy</guid>
+      <pubDate>Fri, 11 Dec 2026 13:25:48 +0300</pubDate>
+    </item>
+    <item>
+      <title>Системные требования и трейлер Final Fantasy VII Revelation</title>
+      <description>Square Enix привезла новый трейлер Final Fantasy VII Revelation на The Game Awards, после чего поделилась системными требованиями. Чтобы играть на «ультрах», нужна RTX 5070 Ti, но … […]</description>
+      <link>https://stopgame.ru/newsdata/73875/sistemnye_trebovaniya_i_trailer_final_fantasy_vii_revelation</link>
+      <comments>https://stopgame.ru/newsdata/73875/sistemnye_trebovaniya_i_trailer_final_fantasy_vii_revelation#comments</comments>
+      <enclosure url="https://images.stopgame.ru/news/2026/12/11/1Yq7_Np.jpg" length="385413" type="image/jpg"/>
+      <guid isPermaLink="true">https://stopgame.ru/newsdata/73875/sistemnye_trebovaniya_i_trailer_final_fantasy_vii_revelation</guid>
+      <pubDate>Fri, 11 Dec 2026 12:47:47 +0300</pubDate>
+    </item>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </channel>
+</rss>

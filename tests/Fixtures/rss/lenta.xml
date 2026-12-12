@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <language>ru</language>
+    <title>Lenta.ru : Новости</title>
+    <description>Новости, статьи, фотографии, видео. Семь дней в неделю, 24 часа в сутки.</description>
+    <link>https://lenta.ru</link>
+    <image>
+      <url>https://lenta.ru/images/small_logo.png</url>
+      <title>Lenta.ru</title>
+      <link>https://lenta.ru</link>
+      <width>134</width>
+      <height>22</height>
+    </image>
+    <atom:link rel="self" type="application/rss+xml" href="http://lenta.ru/rss/news"/>
+<item>
+  <guid>https://lenta.ru/news/2026/12/12/dve-evropeyskie-aviakompanii-podverglis-kiberatake/</guid>
+  <author>Евгений Фоменко</author>
+  <title>Две европейские авиакомпании подверглись кибератаке</title>
+  <link>https://lenta.ru/news/2026/12/12/dve-evropeyskie-aviakompanii-podverglis-kiberatake/</link>
+  <description>
+    <![CDATA[]]>
+  </description>
+  <pubDate>Sat, 12 Dec 2026 16:19:53 +0300</pubDate>
+  <enclosure url="https://icdn.lenta.ru/images/2026/12/12/16/20261212160336038/pic_83d09812122b7d8cbe4f2d0a1f76900c.jpg" type="image/jpeg" length="25195"/>
+  <category>Путешествия</category>
+</item>
+<item>
+  <guid>https://lenta.ru/news/2026/12/12/vzryv-v-serbii-opisali-slovami-gorelo-nebo/</guid>
+  <author>Анастасия Алимпиева</author>
+  <title>Взрыв в Сербии описали словами «горело небо»</title>
+  <link>https://lenta.ru/news/2026/12/12/vzryv-v-serbii-opisali-slovami-gorelo-nebo/</link>
+  <description>
+    <![CDATA[]]>
+  </description>
+  <pubDate>Sat, 12 Dec 2026 16:19:00 +0300</pubDate>
+  <enclosure url="https://icdn.lenta.ru/images/2026/12/12/16/20261212161745682/pic_380c2f1d1e166a58da39cee928bde3d2.jpg" type="image/jpeg" length="13387"/>
+  <category>Мир</category>
+</item>
+<item>
+  <guid>https://lenta.ru/news/2026/12/12/pitbuli-bez-namordnikov-nabrosilis-na-rossiyanku-na-glazah-u-rebenka/</guid>
+  <author>Алиса Дмитриева</author>
+  <title>Питбули без намордников набросились на россиянку на глазах у ребенка</title>
+  <link>https://lenta.ru/news/2026/12/12/pitbuli-bez-namordnikov-nabrosilis-na-rossiyanku-na-glazah-u-rebenka/</link>
+  <description>
+    <![CDATA[]]>
+  </description>
+  <pubDate>Sat, 12 Dec 2026 16:14:36 +0300</pubDate>
+  <enclosure url="https://icdn.lenta.ru/images/2026/12/12/16/20261212161425731/pic_afa472e0961c1d38d5fc78b9b5ff10d4.jpg" type="image/jpeg" length="26665"/>
+  <category>Россия</category>
+</item>
+<item>
+  <guid>https://lenta.ru/news/2026/12/12/posredniki-stali-predlagat-uslugi-po-vykupu-biletov-na-schelkunchika/</guid>
+  <author>Олег Давыдов</author>
+  <title>Посредники стали предлагать услуги по выкупу билетов на «Щелкунчика»</title>
+  <link>https://lenta.ru/news/2026/12/12/posredniki-stali-predlagat-uslugi-po-vykupu-biletov-na-schelkunchika/</link>
+  <description>
+    <![CDATA[]]>
+  </description>
+  <pubDate>Sat, 12 Dec 2026 16:11:00 +0300</pubDate>
+  <enclosure url="https://icdn.lenta.ru/images/2026/12/12/15/20261212154122763/pic_14a0bf982a20bf5cc5f1df156833c74d.jpg" type="image/jpeg" length="40791"/>
+  <category>Культура</category>
+</item>
+<item>
+  <guid>https://lenta.ru/news/2026/12/12/long-vs-rossii-udarili-po-gazovym-stantsiyam-i-energoob-ektam-na-ukraine-porazhen-most-v-podkontrolnoy-vsu-stolitse-regiona/</guid>
+  <author>Анастасия Алимпиева</author>
+  <title>ВС России ударили по газовым станциям и энергообъектам на Украине. Поражен мост в подконтрольной ВСУ столице региона</title>
+  <link>https://lenta.ru/news/2026/12/12/long-vs-rossii-udarili-po-gazovym-stantsiyam-i-energoob-ektam-na-ukraine-porazhen-most-v-podkontrolnoy-vsu-stolitse-regiona/</link>
+  <description>
+    <![CDATA[]]>
+  </description>
+  <pubDate>Sat, 12 Dec 2026 16:08:00 +0300</pubDate>
+  <enclosure url="https://icdn.lenta.ru/images/2026/12/12/16/20261212160053936/pic_2ef3ec6e20b91efaa61b336fa42ad247.jpg" type="image/jpeg" length="33823"/>
+  <category>Бывший СССР</category>
+</item>
+<item>
+  <guid>https://lenta.ru/news/2026/12/12/v-shvetsii-otsenili-vliyanie-vizovyh-zapretov-es-na-politicheskiy-kurs-putina/</guid>
+  <author>Максим Браиловский</author>
+  <title>В Швеции оценили влияние визовых запретов ЕС на политический курс Путина</title>
+  <link>https://lenta.ru/news/2026/12/12/v-shvetsii-otsenili-vliyanie-vizovyh-zapretov-es-na-politicheskiy-kurs-putina/</link>
+  <description>
+    <![CDATA[]]>
+  </description>
+  <pubDate>Sat, 12 Dec 2026 16:07:00 +0300</pubDate>
+  <enclosure url="https://icdn.lenta.ru/images/2026/12/12/16/20261212160552498/pic_c6140f5d9d8e045fdafe859bb746d21c.jpg" type="image/jpeg" length="35535"/>
+  <category>Мир</category>
+</item>
+<item>
+  <guid>https://lenta.ru/news/2026/12/12/minoborony-rossii-pokazalo-kadry-porazheniya-estakady-dneprovskoy-ges/</guid>
+  <author>Екатерина Ештокина</author>
+  <title>Минобороны России показало кадры поражения эстакады Днепровской ГЭС</title>
+  <link>https://lenta.ru/news/2026/12/12/minoborony-rossii-pokazalo-kadry-porazheniya-estakady-dneprovskoy-ges/</link>
+  <description>
+    <![CDATA[]]>
+  </description>
+  <pubDate>Sat, 12 Dec 2026 16:02:00 +0300</pubDate>
+  <enclosure url="https://icdn.lenta.ru/images/2026/12/12/15/20261212153148988/pic_df26c0941cfe89d3e5566b6305e1cbd1.jpg" type="image/jpeg" length="15985"/>
+  <category>Бывший СССР</category>
+</item>
+<item>
+  <guid>https://lenta.ru/news/2026/12/12/v-irake-vyskazalis-o-pokupke-rossiyskih-zrk-s-400/</guid>
+  <author>Алиса Дмитриева</author>
+  <title>В Ираке высказались о покупке российских ЗРК С-400</title>
+  <link>https://lenta.ru/news/2026/12/12/v-irake-vyskazalis-o-pokupke-rossiyskih-zrk-s-400/</link>
+  <description>
+    <![CDATA[]]>
+  </description>
+  <pubDate>Sat, 12 Dec 2026 15:59:00 +0300</pubDate>
+  <enclosure url="https://icdn.lenta.ru/images/2026/12/12/15/20261212154719383/pic_705b8df475ed941a15beedd862f82bda.jpg" type="image/jpeg" length="32087"/>
+  <category>Мир</category>
+</item>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </channel>
+</rss>
