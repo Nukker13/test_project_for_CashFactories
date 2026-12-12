@@ -5,13 +5,15 @@ namespace App\Http\Controllers;
 use App\Models\Profile;
 use App\Services\Calendar\CalendarMonth;
 use App\Services\Calendar\SelectedDate;
+use App\Services\Fun\DailyText;
+use App\Services\Fun\DiceService;
 use App\Services\Habits\HabitService;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
 class DashboardController extends Controller
 {
-    public function __invoke(Request $request, HabitService $habits): View
+    public function __invoke(Request $request, HabitService $habits, DailyText $texts, DiceService $dice): View
     {
         // ?date= (пусто) middleware превращает в null — отличаем его от отсутствующего параметра.
         $rawDate = $request->query->has('date') ? ($request->query('date') ?? '') : null;
@@ -25,8 +27,15 @@ class DashboardController extends Controller
             session()->now('warning', $selected->warning);
         }
 
+        $profile = Profile::current();
+        $sign = $profile?->zodiac();
+
         return view('dashboard', [
-            'profile' => Profile::current(),
+            'profile' => $profile,
+            'sign' => $sign,
+            'affirmation' => $texts->affirmation($selected->date),
+            'horoscope' => $sign ? $texts->horoscope($selected->date, $sign['slug']) : null,
+            'rolls' => $dice->rollsFor($selected->date),
             'selected' => $selected,
             'calendar' => $calendar,
             'habits' => $habits->forDay($selected->date, $selected->today),

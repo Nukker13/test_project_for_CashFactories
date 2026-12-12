@@ -2,7 +2,6 @@
 
 @section('header-extra')
     @if ($profile)
-        @php($sign = $profile->zodiac())
         <a href="{{ route('profile.edit') }}" class="text-sm text-stone-600 hover:text-stone-900">
             {{ $sign['symbol'] }} {{ $sign['name'] }} · {{ \App\Support\Ru::age($profile->age()) }} · <span class="underline">профиль</span>
         </a>
@@ -32,10 +31,8 @@
         <div class="min-w-0 space-y-6 lg:col-start-2">
             <div class="grid gap-6 xl:grid-cols-2">
                 @include('tiles.habits')
-                <section class="rounded-lg bg-white p-6 shadow-sm">
-                    <h2 class="font-serif text-xl font-bold">Развлечения и новости</h2>
-                    <p class="mt-2 text-stone-600">Скоро здесь.</p>
-                </section>
+                @include('tiles.day')
+                @include('tiles.dice')
             </div>
         </div>
     </div>

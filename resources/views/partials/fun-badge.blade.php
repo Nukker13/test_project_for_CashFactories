@@ -1,0 +1,1 @@
+<span class="inline-flex items-center gap-1 rounded-full bg-violet-100 px-2 py-0.5 text-xs font-medium text-violet-800" title="Не прогноз и не совет: текст собирается из шаблонов по дате и знаку">✦ Развлечение</span>

@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\FunController;
 use App\Http\Controllers\HabitController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
@@ -13,3 +14,5 @@ Route::post('/profile', [ProfileController::class, 'update'])->name('profile.upd
 Route::post('/habits', [HabitController::class, 'store'])->name('habits.store');
 Route::post('/habits/{habit}/toggle', [HabitController::class, 'toggle'])->whereNumber('habit')->name('habits.toggle');
 Route::delete('/habits/{habit}', [HabitController::class, 'destroy'])->whereNumber('habit')->name('habits.destroy');
+
+Route::post('/dice', [FunController::class, 'roll'])->name('dice.roll');
