@@ -73,7 +73,7 @@ class NewsFeed
             ->orderByRaw('published_at IS NULL')
             ->orderByDesc('published_at')
             ->orderByDesc('id')
-            ->limit(200)
+            ->limit(1000) // весь кэш за KEEP_DAYS дней: ранжируются все, а не только свежие
             ->get();
     }
 

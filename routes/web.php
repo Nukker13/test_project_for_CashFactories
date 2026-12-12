@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AdaptationController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\FunController;
 use App\Http\Controllers\HabitController;
@@ -21,3 +22,5 @@ Route::post('/dice', [FunController::class, 'roll'])->name('dice.roll');
 
 Route::get('/news', [NewsController::class, 'index'])->name('news.index');
 Route::post('/news/refresh', [NewsController::class, 'refresh'])->name('news.refresh');
+Route::post('/news/{item}/feedback', [NewsController::class, 'feedback'])->whereNumber('item')->name('news.feedback');
+Route::post('/adaptation/reset', [AdaptationController::class, 'reset'])->name('adaptation.reset');

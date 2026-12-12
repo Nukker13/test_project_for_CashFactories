@@ -18,7 +18,8 @@
     @endunless
 
     {{-- Без JS календарь раскрыт всегда; с Alpine на узком экране сворачивается в полосу (при листании месяцев остаётся открытым). --}}
-    <div x-data="{ calendarOpen: {{ request()->has('m') ? 'true' : 'false' }} }" class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:grid-rows-[auto_1fr]">
+    {{-- Широкий экран: слева календарь и панель адаптации, справа плитки. Узкий: шапка дня, календарь (свёрнут), плитки, адаптация. --}}
+    <div x-data="{ calendarOpen: {{ request()->has('m') ? 'true' : 'false' }} }" class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:grid-rows-[auto_auto_1fr]">
         <div class="lg:col-start-2">
             @include('partials.day-header')
         </div>
@@ -28,7 +29,7 @@
             @include('tiles.calendar')
         </aside>
 
-        <div class="min-w-0 space-y-6 lg:col-start-2">
+        <div class="min-w-0 space-y-6 lg:col-start-2 lg:row-span-2 lg:row-start-2">
             <div class="grid gap-6 xl:grid-cols-2">
                 @include('tiles.habits')
                 @include('tiles.day')
@@ -36,6 +37,10 @@
                 @include('tiles.dice')
             </div>
             @include('tiles.news')
+        </div>
+
+        <div class="lg:col-start-1 lg:row-start-3">
+            @include('partials.adaptation-panel')
         </div>
     </div>
 @endsection

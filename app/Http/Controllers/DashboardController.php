@@ -9,12 +9,13 @@ use App\Services\Fun\DailyText;
 use App\Services\Fun\DiceService;
 use App\Services\Fun\TarotService;
 use App\Services\Habits\HabitService;
+use App\Services\News\AdaptationService;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
 class DashboardController extends Controller
 {
-    public function __invoke(Request $request, HabitService $habits, DailyText $texts, DiceService $dice, TarotService $tarot): View
+    public function __invoke(Request $request, HabitService $habits, DailyText $texts, DiceService $dice, TarotService $tarot, AdaptationService $adaptation): View
     {
         // ?date= (пусто) middleware превращает в null — отличаем его от отсутствующего параметра.
         $rawDate = $request->query->has('date') ? ($request->query('date') ?? '') : null;
@@ -38,6 +39,7 @@ class DashboardController extends Controller
             'horoscope' => $sign ? $texts->horoscope($selected->date, $sign['slug']) : null,
             'tarot' => $tarot->cardFor($selected->date),
             'rolls' => $dice->rollsFor($selected->date),
+            'adaptation' => $adaptation->panel(),
             'selected' => $selected,
             'calendar' => $calendar,
             'habits' => $habits->forDay($selected->date, $selected->today),

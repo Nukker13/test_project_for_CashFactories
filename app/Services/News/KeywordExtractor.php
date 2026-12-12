@@ -29,7 +29,7 @@ class KeywordExtractor
     {
         preg_match_all('/[\p{L}][\p{L}\p{N}-]{3,}/u', mb_strtolower($text), $m);
 
-        $stop = array_flip(self::STOP_WORDS);
+        $stop = array_flip(array_map(fn ($w) => str_replace('ё', 'е', $w), self::STOP_WORDS));
         $stems = [];
         foreach ($m[0] as $word) {
             $word = trim(str_replace('ё', 'е', $word), '-');

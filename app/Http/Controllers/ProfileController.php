@@ -46,6 +46,10 @@ class ProfileController extends Controller
             'interests' => $interests,
         ]);
 
+        if ($interestsChanged) {
+            $request->session()->put(NewsController::SHIFT_FLAG, true); // показать, как сдвинулась подборка (C2)
+        }
+
         $message = match (true) {
             $isNew => 'Профиль сохранён. Подборка новостей настроена по вашим интересам.',
             $interestsChanged => 'Профиль сохранён. Интересы изменились — подборка новостей пересчитана.',
