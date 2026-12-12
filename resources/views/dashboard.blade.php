@@ -30,10 +30,13 @@
         </aside>
 
         <div class="min-w-0 space-y-6 lg:col-start-2">
-            <section class="rounded-lg bg-white p-6 shadow-sm">
-                <h2 class="font-serif text-xl font-bold">Плитки дня</h2>
-                <p class="mt-2 text-stone-600">Здесь появятся привычки, развлечения и новости.</p>
-            </section>
+            <div class="grid gap-6 xl:grid-cols-2">
+                @include('tiles.habits')
+                <section class="rounded-lg bg-white p-6 shadow-sm">
+                    <h2 class="font-serif text-xl font-bold">Развлечения и новости</h2>
+                    <p class="mt-2 text-stone-600">Скоро здесь.</p>
+                </section>
+            </div>
         </div>
     </div>
 @endsection
