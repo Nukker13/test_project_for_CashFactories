@@ -18,8 +18,22 @@
         </section>
     @endunless
 
-    <section class="rounded-lg bg-white p-6 shadow-sm">
-        <h2 class="font-serif text-xl font-bold">Кабинет</h2>
-        <p class="mt-2 text-stone-600">Здесь появятся плитки: привычки, календарь, развлечения и новости.</p>
-    </section>
+    {{-- Без JS календарь раскрыт всегда; с Alpine на узком экране сворачивается в полосу (при листании месяцев остаётся открытым). --}}
+    <div x-data="{ calendarOpen: {{ request()->has('m') ? 'true' : 'false' }} }" class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:grid-rows-[auto_1fr]">
+        <div class="lg:col-start-2">
+            @include('partials.day-header')
+        </div>
+
+        <aside id="calendar-panel" class="space-y-6 lg:col-start-1 lg:row-span-2 lg:row-start-1"
+               x-bind:class="calendarOpen ? '' : 'max-lg:hidden'">
+            @include('tiles.calendar')
+        </aside>
+
+        <div class="min-w-0 space-y-6 lg:col-start-2">
+            <section class="rounded-lg bg-white p-6 shadow-sm">
+                <h2 class="font-serif text-xl font-bold">Плитки дня</h2>
+                <p class="mt-2 text-stone-600">Здесь появятся привычки, развлечения и новости.</p>
+            </section>
+        </div>
+    </div>
 @endsection
