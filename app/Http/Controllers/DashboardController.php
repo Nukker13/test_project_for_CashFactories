@@ -7,13 +7,14 @@ use App\Services\Calendar\CalendarMonth;
 use App\Services\Calendar\SelectedDate;
 use App\Services\Fun\DailyText;
 use App\Services\Fun\DiceService;
+use App\Services\Fun\TarotService;
 use App\Services\Habits\HabitService;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
 class DashboardController extends Controller
 {
-    public function __invoke(Request $request, HabitService $habits, DailyText $texts, DiceService $dice): View
+    public function __invoke(Request $request, HabitService $habits, DailyText $texts, DiceService $dice, TarotService $tarot): View
     {
         // ?date= (пусто) middleware превращает в null — отличаем его от отсутствующего параметра.
         $rawDate = $request->query->has('date') ? ($request->query('date') ?? '') : null;
@@ -35,6 +36,7 @@ class DashboardController extends Controller
             'sign' => $sign,
             'affirmation' => $texts->affirmation($selected->date),
             'horoscope' => $sign ? $texts->horoscope($selected->date, $sign['slug']) : null,
+            'tarot' => $tarot->cardFor($selected->date),
             'rolls' => $dice->rollsFor($selected->date),
             'selected' => $selected,
             'calendar' => $calendar,

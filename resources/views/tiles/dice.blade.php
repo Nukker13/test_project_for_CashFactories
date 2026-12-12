@@ -12,7 +12,7 @@
                 'bg-violet-700 text-white' => $last,
                 'bg-stone-200 text-stone-400' => ! $last,
              ])
-             @if ($last && session('rolled')) x-data x-init="$el.animate([{ transform: 'rotate(-200deg) scale(.6)' }, { transform: 'none' }], { duration: 500, easing: 'ease-out' })" @endif
+             @if ($last && session('rolled')) x-data x-init="matchMedia('(prefers-reduced-motion: reduce)').matches || $el.animate([{ transform: 'rotate(-200deg) scale(.6)' }, { transform: 'none' }], { duration: 500, easing: 'ease-out' })" @endif
              >
             <span aria-hidden="true">{{ $last?->value ?? '?' }}</span>
             <span class="sr-only">{{ $last ? 'Выпало '.$last->value : 'Бросков ещё не было' }}</span>

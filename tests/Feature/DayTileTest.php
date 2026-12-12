@@ -48,6 +48,6 @@ class DayTileTest extends TestCase
     {
         $html = $this->get('/')->getContent();
 
-        $this->assertSame(2, substr_count($html, '✦ Развлечение'));
+        $this->assertSame(3, substr_count($html, '✦ Развлечение')); // установка+гороскоп, Таро, кубик
     }
 }

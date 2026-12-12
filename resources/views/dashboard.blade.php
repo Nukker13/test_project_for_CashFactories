@@ -32,6 +32,7 @@
             <div class="grid gap-6 xl:grid-cols-2">
                 @include('tiles.habits')
                 @include('tiles.day')
+                @include('tiles.tarot')
                 @include('tiles.dice')
             </div>
         </div>
