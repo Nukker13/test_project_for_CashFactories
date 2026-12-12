@@ -40,7 +40,7 @@ class TarotTest extends TestCase
                 $this->assertNotEmpty($card[$side]['meaning'], "{$key} {$side}");
                 $this->assertGreaterThanOrEqual(3, count($card[$side]['keywords']), "{$key} {$side}");
             }
-            $this->assertFileExists(public_path("tarot/{$key}.jpg"));
+            $this->assertFileExists(public_path("images/tarot/{$key}.jpg"));
         }
     }
 

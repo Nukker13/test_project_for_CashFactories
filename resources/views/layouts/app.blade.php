@@ -25,6 +25,24 @@
         .news-feed.htmx-request > :not(.news-skeleton) { opacity: .45; transition: opacity .2s; }
     </style>
 
+    {{--
+        Защита от двойной отправки обычных форм (двойной клик). Синхронно и без CDN: Alpine блокирует кнопку
+        только на следующем тике, и второй клик успевал отправить форму ещё раз — браузер обрывал первый
+        запрос, и встроенный сервер `php artisan serve` отвечал 404. htmx-формы защищены hx-disabled-elt.
+    --}}
+    <script>
+        document.addEventListener('submit', function (e) {
+            var form = e.target;
+            if (e.defaultPrevented || form.hasAttribute('hx-post')) return;
+            if (form.dataset.submitting) { e.preventDefault(); return; }
+            form.dataset.submitting = '1';
+        });
+        // Возврат «Назад» из bfcache — формы снова доступны.
+        window.addEventListener('pageshow', function () {
+            document.querySelectorAll('form[data-submitting]').forEach(function (f) { delete f.dataset.submitting; });
+        });
+    </script>
+
     {{-- Без Node: Tailwind, Alpine и htmx через CDN (версии зафиксированы) --}}
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.0/dist/cdn.min.js"></script>

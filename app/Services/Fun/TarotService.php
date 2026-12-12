@@ -76,7 +76,7 @@ class TarotService
             'reversed' => $draw->reversed,
             'keywords' => $side['keywords'],
             'meaning' => $side['meaning'],
-            'image' => 'tarot/'.$draw->card_key.'.jpg',
+            'image' => 'images/tarot/'.$draw->card_key.'.jpg',
             'drawn_at' => $draw->drawn_at,
         ];
     }
