@@ -11,24 +11,20 @@
         <blockquote class="mt-1 font-serif text-lg italic">«{{ $affirmation }}»</blockquote>
     </figure>
 
-    <div class="mt-4" x-data="{ open: {{ $horoscope ? 'false' : 'true' }} }">
-        <div class="flex items-center justify-between gap-2">
-            <h3 class="text-xs uppercase tracking-wide text-stone-500">
-                Гороскоп @if ($sign) · {{ $sign['symbol'] }} {{ $sign['name'] }} @endif
-            </h3>
-            @if ($horoscope)
-                <button type="button" x-on:click="open = ! open" x-bind:aria-expanded="open" aria-controls="horoscope-text"
-                        class="rounded-md border border-violet-300 px-2 py-1 text-xs font-medium text-violet-800 hover:bg-violet-50"
-                        style="display: none" x-show="true">
-                    <span x-text="open ? 'Свернуть' : 'Открыть гороскоп'">Открыть гороскоп</span>
-                </button>
-            @endif
-        </div>
+    {{-- Нативный <details>: «Открыть гороскоп» работает без JS и без мигания при загрузке. --}}
+    <div class="mt-4">
         @if ($horoscope)
-            {{-- Без JS текст виден сразу; с Alpine — по кнопке «Открыть гороскоп». --}}
-            <noscript><style>#horoscope-text { display: block !important; }</style></noscript>
-            <p id="horoscope-text" x-show="open" x-cloak x-transition class="mt-2 text-stone-700">{{ $horoscope }}</p>
+            <details>
+                <summary class="flex cursor-pointer list-none items-center justify-between gap-2 [&::-webkit-details-marker]:hidden">
+                    <span class="text-xs uppercase tracking-wide text-stone-500">Гороскоп · {{ $sign['symbol'] }} {{ $sign['name'] }}</span>
+                    <span class="rounded-md border border-violet-300 px-2 py-1 text-xs font-medium text-violet-800 hover:bg-violet-50">
+                        <span class="when-closed">Открыть гороскоп</span><span class="when-open">Свернуть</span>
+                    </span>
+                </summary>
+                <p id="horoscope-text" class="mt-2 text-stone-700">{{ $horoscope }}</p>
+            </details>
         @else
+            <h3 class="text-xs uppercase tracking-wide text-stone-500">Гороскоп</h3>
             <p class="mt-2 rounded-md border border-dashed border-stone-300 p-3 text-sm text-stone-600">
                 Гороскоп зависит от знака зодиака. <a href="{{ route('profile.edit') }}" class="font-medium text-violet-800 underline">Укажите дату рождения</a> — и он появится.
             </p>

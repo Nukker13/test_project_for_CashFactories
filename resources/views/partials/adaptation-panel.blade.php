@@ -62,10 +62,9 @@
         </ul>
     </details>
 
-    <form method="POST" action="{{ route('adaptation.reset') }}" class="mt-3" x-data="{ confirming: false }">
+    <form method="POST" action="{{ route('adaptation.reset') }}" class="mt-3" x-data="{ confirming: false }" onsubmit="return !! window.Alpine || confirm('Сбросить отметки и выученные веса?')">
         @csrf
-        <button type="button" x-show="! confirming" style="display: none" x-on:click="confirming = true" class="rounded-md border border-sky-700 px-3 py-1.5 text-xs font-medium text-sky-800 hover:bg-sky-50">Сбросить адаптацию</button>
-        <noscript><button type="submit" class="rounded-md border border-sky-700 px-3 py-1.5 text-xs font-medium text-sky-800">Сбросить адаптацию</button></noscript>
+        <button type="submit" x-show="! confirming" x-on:click.prevent="confirming = true" class="rounded-md border border-sky-700 px-3 py-1.5 text-xs font-medium text-sky-800 hover:bg-sky-50">Сбросить адаптацию</button>
         <span x-show="confirming" x-cloak class="flex flex-wrap items-center gap-1 text-xs">
             <span>Удалить отметки и веса? Профиль и привычки останутся.</span>
             <button type="submit" class="rounded bg-sky-700 px-2 py-1 font-medium text-white hover:bg-sky-800">Сбросить</button>

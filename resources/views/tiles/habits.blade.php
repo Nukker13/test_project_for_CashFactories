@@ -52,13 +52,13 @@
                         </div>
                     </div>
 
-                    {{-- Удаление с инлайн-подтверждением (без confirm()). Без JS кнопка удаляет сразу. --}}
-                    <form method="POST" action="{{ route('habits.destroy', $habit) }}" class="shrink-0">
+                    {{-- Удаление: с Alpine — инлайн-подтверждение (без confirm()); без Alpine/JS кнопка просто удаляет. --}}
+                    {{-- Без Alpine (CDN недоступен) — аварийное подтверждение браузера, чтобы не удалить историю случайно. --}}
+                    <form method="POST" action="{{ route('habits.destroy', $habit) }}" class="shrink-0" onsubmit="return !! window.Alpine || confirm('Удалить привычку вместе с историей отметок?')">
                         @csrf
                         @method('DELETE')
                         <input type="hidden" name="date" value="{{ $selected->key() }}">
-                        <button type="button" x-show="! confirming" style="display: none" x-on:click="confirming = true" class="rounded px-2 py-1 text-stone-400 hover:bg-red-50 hover:text-red-700" title="Удалить привычку" aria-label="Удалить привычку {{ $habit->name }}">✕</button>
-                        <noscript><button type="submit" class="rounded px-2 py-1 text-sm text-red-700">Удалить</button></noscript>
+                        <button type="submit" x-show="! confirming" x-on:click.prevent="confirming = true" class="rounded px-2 py-1 text-stone-400 hover:bg-red-50 hover:text-red-700" title="Удалить привычку" aria-label="Удалить привычку {{ $habit->name }}">✕</button>
                         <span x-show="confirming" x-cloak class="flex items-center gap-1 text-xs">
                             <span class="text-stone-600">Удалить с историей?</span>
                             <button type="submit" class="rounded bg-red-700 px-2 py-1 font-medium text-white hover:bg-red-800">Да</button>

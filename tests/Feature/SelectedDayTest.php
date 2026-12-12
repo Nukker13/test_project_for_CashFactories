@@ -53,7 +53,7 @@ class SelectedDayTest extends TestCase
 
     public function test_future_day_is_marked_view_only(): void
     {
-        $this->get('/?date=2026-12-13')->assertOk()->assertSee('будущее — только просмотр');
+        $this->get('/?date=2026-12-13')->assertOk()->assertSee('будущее<span class="hidden sm:inline"> — только просмотр', false);
     }
 
     public function test_month_navigation_keeps_selected_day(): void
@@ -61,7 +61,7 @@ class SelectedDayTest extends TestCase
         $this->get('/?date=2026-12-05&m=2027-01')
             ->assertOk()
             ->assertSee('январь 2027')
-            ->assertSee('сб, 5 декабря 2026');
+            ->assertSee('сб, 5 декабря');
     }
 
     public function test_today_follows_moscow_timezone_near_midnight(): void

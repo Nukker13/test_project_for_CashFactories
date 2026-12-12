@@ -27,6 +27,15 @@
         <noscript><p class="text-sm"><a href="{{ route('news.index') }}" class="underline">Открыть подборку новостей</a> (JavaScript отключён).</p></noscript>
     </div>
 
+    {{-- htmx не загрузился с CDN (JS при этом работает) — вместо вечных скелетонов ссылка на страницу новостей. --}}
+    <script>
+        setTimeout(function () {
+            if (! window.htmx) {
+                document.getElementById('news-feed').innerHTML = '<p class="text-sm">Не удалось загрузить скрипты интерфейса. <a class="underline" href="{{ route('news.index') }}">Открыть подборку новостей</a></p>';
+            }
+        }, 4000);
+    </script>
+
     <template id="news-error">
         <div class="rounded-md border-l-4 border-red-600 bg-red-50 p-4 text-sm text-red-900" role="alert">
             Не удалось получить подборку от сервера. Проверьте, что приложение запущено, и нажмите «Обновить».

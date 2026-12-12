@@ -43,6 +43,20 @@ final class Ru
         );
     }
 
+    private const MONTHS_SHORT = [1 => 'янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
+
+    /** «ср, 30 дек» — для самых узких экранов. */
+    public static function dayShort(DateTimeInterface $date): string
+    {
+        return sprintf('%s, %d %s', self::WEEKDAYS_SHORT[(int) $date->format('N')], (int) $date->format('j'), self::MONTHS_SHORT[(int) $date->format('n')]);
+    }
+
+    /** «сб, 12 декабря» — без года. */
+    public static function dayWeekMonth(DateTimeInterface $date): string
+    {
+        return self::WEEKDAYS_SHORT[(int) $date->format('N')].', '.self::dayMonth($date);
+    }
+
     /** «12 декабря». */
     public static function dayMonth(DateTimeInterface $date): string
     {

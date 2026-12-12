@@ -19,7 +19,7 @@
 
     {{-- Без JS календарь раскрыт всегда; с Alpine на узком экране сворачивается в полосу (при листании месяцев остаётся открытым). --}}
     {{-- Широкий экран: слева календарь и панель адаптации, справа плитки. Узкий: шапка дня, календарь (свёрнут), плитки, адаптация. --}}
-    <div x-data="{ calendarOpen: {{ request()->has('m') ? 'true' : 'false' }} }" class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:grid-rows-[auto_auto_1fr]">
+    <div x-data="{ calendarOpen: {{ request()->has('m') ? 'true' : 'false' }} }" class="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:grid-rows-[auto_auto_1fr]">
         <div class="lg:col-start-2">
             @include('partials.day-header')
         </div>
@@ -30,7 +30,7 @@
         </aside>
 
         <div class="min-w-0 space-y-6 lg:col-start-2 lg:row-span-2 lg:row-start-2">
-            <div class="grid gap-6 xl:grid-cols-2">
+            <div class="grid grid-cols-[minmax(0,1fr)] gap-6 xl:grid-cols-2">
                 @include('tiles.habits')
                 @include('tiles.day')
                 @include('tiles.tarot')

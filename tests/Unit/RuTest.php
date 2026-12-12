@@ -26,5 +26,6 @@ class RuTest extends TestCase
         $this->assertSame('сб, 12 декабря 2026', Ru::dayLong($d));
         $this->assertSame('12 декабря', Ru::dayMonth($d));
         $this->assertSame('декабрь 2026', Ru::month($d));
+        $this->assertSame('ср, 30 сен', Ru::dayShort(CarbonImmutable::parse('2026-09-30')));
     }
 }
